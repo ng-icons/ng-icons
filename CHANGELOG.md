@@ -1,3 +1,20 @@
+## 36.2.0 (2026-12-01)
+
+### 🚀 Features
+
+- **icons:** update icon sets to latest upstream versions ([#280](https://github.com/ng-icons/ng-icons/pull/280))
+- **openng-icons:** freeze primeicons at 7.0.0 and add @ng-icons/openng-icons ([#277](https://github.com/ng-icons/ng-icons/pull/277), [#268](https://github.com/ng-icons/ng-icons/issues/268))
+
+### 🩹 Fixes
+
+- **documentation:** keep variant chips when every variant in a set is muted ([#276](https://github.com/ng-icons/ng-icons/pull/276))
+
+### ❤️ Thank You
+
+- Ashley Hunter
+- Jeevan @JeevanMahesha
+- Marc Stammerjohann @marcjulian
+
 ## 36.1.0 (2026-09-25)
 
 ### 🚀 Features
