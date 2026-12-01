@@ -81,6 +81,12 @@ export const SET_META: Record<string, SetMeta> = {
     website: 'game-icons.net',
     license: 'CC-BY-3.0',
   },
+  '@ng-icons/gentleface': {
+    name: 'Gentleface',
+    website: 'gentleface.com',
+    license: 'MIT',
+    note: 'Drawn on a 16px grid, so use it at 16px or an exact multiple. Brand icons are trademarks of their owners, and the Android robot is CC BY 3.0.',
+  },
   '@ng-icons/heroicons': {
     name: 'Heroicons',
     website: 'heroicons.com',
