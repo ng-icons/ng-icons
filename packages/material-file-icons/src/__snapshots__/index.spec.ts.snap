@@ -17,6 +17,7 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfAdvplPtmCloneUncolored",
   "matfAdvplTlppCloneUncolored",
   "matfAdvplUncolored",
+  "matfAgentUncolored",
   "matfAhk2CloneUncolored",
   "matfAmplifyUncolored",
   "matfAndroidUncolored",
@@ -375,6 +376,7 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfNetlifyUncolored",
   "matfNextLightUncolored",
   "matfNextUncolored",
+  "matfNextflowUncolored",
   "matfNginxUncolored",
   "matfNgrxActionsUncolored",
   "matfNgrxEffectsUncolored",
@@ -417,6 +419,7 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfPayloadUncolored",
   "matfPdfUncolored",
   "matfPdmUncolored",
+  "matfPegUncolored",
   "matfPercyUncolored",
   "matfPerlUncolored",
   "matfPhpElephantPinkUncolored",
@@ -674,6 +677,7 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfZeaburUncolored",
   "matfZigUncolored",
   "matfZipUncolored",
+  "matfZizmorUncolored",
 ]
 `;
 
@@ -694,6 +698,7 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfAdvplPtmCloneColored",
   "matfAdvplTlppCloneColored",
   "matfAdvplColored",
+  "matfAgentColored",
   "matfAhk2CloneColored",
   "matfAmplifyColored",
   "matfAndroidColored",
@@ -928,6 +933,8 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfFolderBlenderColored",
   "matfFolderBlocOpenColored",
   "matfFolderBlocColored",
+  "matfFolderBluetoothOpenColored",
+  "matfFolderBluetoothColored",
   "matfFolderBowerOpenColored",
   "matfFolderBowerColored",
   "matfFolderBuildkiteOpenColored",
@@ -1630,6 +1637,7 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfNetlifyColored",
   "matfNextLightColored",
   "matfNextColored",
+  "matfNextflowColored",
   "matfNginxColored",
   "matfNgrxActionsColored",
   "matfNgrxEffectsColored",
@@ -1672,6 +1680,7 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfPayloadColored",
   "matfPdfColored",
   "matfPdmColored",
+  "matfPegColored",
   "matfPercyColored",
   "matfPerlColored",
   "matfPhpElephantPinkColored",
@@ -1929,5 +1938,6 @@ exports[`Material File Icons > should ensure the export names have not changed u
   "matfZeaburColored",
   "matfZigColored",
   "matfZipColored",
+  "matfZizmorColored",
 ]
 `;
