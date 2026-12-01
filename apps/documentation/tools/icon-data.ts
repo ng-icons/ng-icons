@@ -228,7 +228,8 @@ function titleCase(slug: string): string {
  *
  * The entry points are the bulk of it, but not all: the display names, websites
  * and licences come from `set-meta.ts`, and which entry points exist at all comes
- * from `tsconfig.base.json`. Keyed on the entry points alone, editing a set's
+ * from `tsconfig.base.json`. How many icons are previewed comes from
+ * `icon-index.ts`. Keyed on the entry points alone, editing a set's
  * name left the old `sets.json` in place and the site showed stale metadata
  * until the directory was deleted by hand.
  */
@@ -246,6 +247,7 @@ export function newestSource(
 
   for (const path of [
     join(__dirname, 'set-meta.ts'),
+    join(__dirname, '../src/app/icons/icon-index.ts'),
     ...(workspaceRoot ? [join(workspaceRoot, 'tsconfig.base.json')] : []),
   ]) {
     if (existsSync(path)) {

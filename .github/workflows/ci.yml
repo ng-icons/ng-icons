@@ -78,12 +78,16 @@ jobs:
       #
       #   pnpm add https://pkg.pr.new/@ng-icons/core@<sha>
       #
-      # `nx affected` above already left dist/packages holding just those
-      # packages and whatever they build against, so the glob scopes itself: a
-      # PR touching one icon set uploads a few MB rather than the ~76 MB all 43
-      # packages weigh together. A change to a shared input, such as the root
-      # package.json or the lockfile, affects every project and does publish all
-      # of them.
+      # Only core and the packages whose own files changed are uploaded.
+      # Everything `nx affected` built is too much: adding a set regenerates
+      # every package's README, which affects all of them, and together they
+      # exceed the 99 MiB pkg.pr.new accepts. It also allows only one publish
+      # per workflow, so the upload cannot be split. READMEs are ignored for
+      # that reason, and a change to a shared input, such as the lockfile,
+      # publishes core alone.
+      #
+      # ponytail: a change to nearly every package's own files would still be
+      # too big. Apply for pkg.pr.new's multipart whitelist if that comes up.
       #
       # Skipped when nothing in packages/ was affected, e.g. a docs-only or
       # workflow-only PR, because the glob would match nothing and the CLI
@@ -95,4 +99,16 @@ jobs:
       # on pull requests from forks.
       - name: Publish preview packages
         if: hashFiles('dist/packages/*/package.json') != ''
-        run: pnpm exec pkg-pr-new publish --commentWithSha './dist/packages/*'
+        run: |
+          changed=$(git diff --name-only "$NX_BASE" "$NX_HEAD" -- packages ':(exclude,glob)packages/**/README.md')
+          packages=()
+          for name in $( (echo core; echo "$changed" | cut -d/ -f2) | sort -u); do
+            if [ -f "dist/packages/$name/package.json" ]; then
+              packages+=("./dist/packages/$name")
+            fi
+          done
+          if [ ${#packages[@]} -eq 0 ]; then
+            echo 'No changed packages to publish.'
+            exit 0
+          fi
+          pnpm exec pkg-pr-new publish --commentWithSha "${packages[@]}"
