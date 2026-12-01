@@ -14,7 +14,12 @@ import { Router } from '@angular/router';
 import { NgIcon } from '@ng-icons/core';
 import { injectDocs } from '../docs/docs-nav';
 import { IconCatalog } from '../icons/icon-catalog';
-import { iconAt, searchIndex, type IconRef } from '../icons/icon-index';
+import {
+  iconAt,
+  previewSize,
+  searchIndex,
+  type IconRef,
+} from '../icons/icon-index';
 import { SvgIcon } from '../icons/svg-icon';
 import { provideUiIcons } from '../shared/ui-icons';
 
@@ -88,7 +93,10 @@ const MAX_DOCS = 4;
                 <span
                   class="border-line text-strong flex size-7 shrink-0 items-center justify-center rounded-lg border"
                 >
-                  <app-svg-icon [svg]="catalog.body(icon)" [size]="18" />
+                  <app-svg-icon
+                    [svg]="catalog.body(icon)"
+                    [size]="previewSize(icon.set, 18)"
+                  />
                 </span>
                 <span
                   class="text-strong min-w-0 flex-1 truncate font-mono text-[13px]"
@@ -181,6 +189,7 @@ const MAX_DOCS = 4;
 })
 export class CommandPalette {
   protected readonly catalog = inject(IconCatalog);
+  protected readonly previewSize = previewSize;
   private readonly router = inject(Router);
   private readonly allDocs = injectDocs();
   private readonly field =

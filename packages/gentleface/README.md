@@ -1,11 +1,11 @@
 > [!NOTE]
 > **Gentleface icons are drawn on a 16px grid.** Use them at 16px or an exact multiple (32px, 48px) to keep them crisp.
 >
-> The icons are MIT licensed, copyright (c) 2026 Alexander Kiselev. Brand icons (`gentlefaceBrand*`) are trademarks of their respective owners, and the MIT license grants no trademark rights.
+> Except for the Android icon noted below, the icons are MIT licensed, copyright (c) 2026 Alexander Kiselev. Brand icons (`gentlefaceBrand*`) are trademarks of their respective owners, and the MIT license grants no trademark rights.
 >
 > - `gentlefaceBrandAndroid*`: the Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).
 > - `gentlefaceBrandLinux*`: Tux is derived from the image by Larry Ewing (lewing@isc.tamu.edu), made with The GIMP.
-> - The upstream `brand-debian` icon is not included, as it is licensed under LGPL-3.0-or-later or CC-BY-SA-3.0 rather than MIT.
+> - The upstream `brand-debian` icon is not included, as it is licensed under LGPL-3.0-or-later or CC-BY-SA-3.0.
 
 <img width="600" alt="logo" src="https://github.com/ng-icons/ng-icons/assets/20795331/8781b0a9-2c8a-4a7f-9afd-13e47d14cffe">
 
@@ -159,7 +159,7 @@ The following packages are available:
 | `@ng-icons/openng-icons`         | MIT                                   |
 | `@ng-icons/keyline-icons`        | MIT                                   |
 | `@ng-icons/reicon`               | MIT                                   |
-| `@ng-icons/gentleface`           | MIT                                   |
+| `@ng-icons/gentleface`           | MIT (Android brand icon: CC BY 3.0)   |
 
 ## Usage
 

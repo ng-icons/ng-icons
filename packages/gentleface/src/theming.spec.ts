@@ -32,7 +32,7 @@ describe.each<[string, Record<string, string>]>([
     expect(offenders).toEqual([]);
   });
 
-  it('leaves out the Debian logo, which is not MIT licensed', () => {
+  it('leaves out the Debian logo, which is under copyleft terms', () => {
     expect(icons).not.toHaveProperty(`gentlefaceBrandDebian${suffix}`);
   });
 });

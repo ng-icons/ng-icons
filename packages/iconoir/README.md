@@ -150,7 +150,7 @@ The following packages are available:
 | `@ng-icons/openng-icons`         | MIT                                   |
 | `@ng-icons/keyline-icons`        | MIT                                   |
 | `@ng-icons/reicon`               | MIT                                   |
-| `@ng-icons/gentleface`           | MIT                                   |
+| `@ng-icons/gentleface`           | MIT (Android brand icon: CC BY 3.0)   |
 
 ## Usage
 

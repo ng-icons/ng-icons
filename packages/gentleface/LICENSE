@@ -27,3 +27,11 @@ Brand icons (brand-*) are trademarks of their respective owners. They are includ
 - brand-android: the Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License.
 - brand-linux: Tux is derived from the image by Larry Ewing (lewing@isc.tamu.edu), made with The GIMP.
 - brand-debian: derived from the Debian Open Use Logo, Copyright (c) 1999 Software in the Public Interest, Inc., released under the GNU Lesser General Public License, version 3 or any later version, or, at your option, the Creative Commons Attribution-ShareAlike 3.0 Unported License. brand-debian is under those terms, not MIT.
+
+--------------------------------------------------------------------------------
+
+Packaging note for @ng-icons/gentleface (not part of the upstream license above)
+
+This package does not include the brand-debian icon in any style, so the
+LGPL-3.0 and CC-BY-SA-3.0 terms described for it above do not apply to this
+package. The Android and Linux icons are included, and their notices apply.

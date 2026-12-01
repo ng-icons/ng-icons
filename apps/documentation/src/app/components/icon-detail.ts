@@ -16,6 +16,7 @@ import { IconCatalog } from '../icons/icon-catalog';
 import {
   iconAt,
   matchAcrossSets,
+  previewSize,
   type IconIndex,
   type IconRef,
 } from '../icons/icon-index';
@@ -88,7 +89,7 @@ type Snippet = 'import' | 'template';
     <div
       class="border-line bg-bg-weak text-strong mt-4 flex h-44 items-center justify-center rounded-[14px] border"
     >
-      <app-svg-icon [svg]="svg()" [size]="72" />
+      <app-svg-icon [svg]="svg()" [size]="previewSize(icon().set, 72)" />
     </div>
 
     <div class="mt-3 flex gap-2">
@@ -189,7 +190,10 @@ type Snippet = 'import' | 'template';
               (click)="selected.emit(match)"
               [title]="match.name"
             >
-              <app-svg-icon [svg]="catalog.body(match)" [size]="22" />
+              <app-svg-icon
+                [svg]="catalog.body(match)"
+                [size]="previewSize(match.set, 22)"
+              />
               <span class="text-soft max-w-full truncate px-1 text-[9px]">
                 {{ match.set.name }}
               </span>
@@ -213,6 +217,7 @@ export class IconDetail {
   readonly dismiss = output<void>();
   readonly selected = output<IconRef>();
 
+  protected readonly previewSize = previewSize;
   protected readonly snippets: Snippet[] = ['import', 'template'];
   protected readonly snippet = signal<Snippet>('import');
   protected readonly copied = signal(false);

@@ -21,8 +21,21 @@ export interface IconSet {
   license: string;
   /** Short caveat for the set, e.g. that it is frozen. */
   note?: string;
+  /** Pixel grid the icons need to be shown at a multiple of to stay crisp. */
+  grid?: number;
   count: number;
   variants: IconVariant[];
+}
+
+/** How many icons each card on the icon sets page shows. */
+export const PREVIEW_COUNT = 6;
+
+/** Each set's first few icon bodies by slug, as served in `previews.json`. */
+export type SetPreviews = Record<string, string[]>;
+
+/** The closest size to `size` that keeps a pixel-aligned set on its grid. */
+export function previewSize({ grid }: IconSet, size: number): number {
+  return grid ? Math.max(1, Math.round(size / grid)) * grid : size;
 }
 
 export interface IconIndex {

@@ -14,6 +14,7 @@ import {
   discoverIconSets,
   expectedFiles,
   newestSource,
+  PREVIEWS_FILE,
   readVersion,
   setNamesFile,
   variantBodiesFile,
@@ -29,6 +30,7 @@ const STATS_ID = 'virtual:icon-stats';
  * serves them in dev and copies them in a build:
  *
  *   assets/icons/sets.json                 every set, its variants and counts
+ *   assets/icons/previews.json            a few icons per set, for /iconsets
  *   assets/icons/<set>.names.json          icon names per variant, for search
  *   assets/icons/<set>.<variant>.json      icon bodies, fetched when rendered
  *
@@ -75,6 +77,11 @@ export function iconData(workspaceRoot: string, appRoot: string): Plugin {
 
     const data = buildIconData(sources);
     mkdirSync(outputDir, { recursive: true });
+
+    writeFileSync(
+      join(outputDir, PREVIEWS_FILE),
+      JSON.stringify(data.previews),
+    );
 
     for (const set of data.sets) {
       writeFileSync(

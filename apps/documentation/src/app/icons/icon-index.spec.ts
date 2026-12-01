@@ -7,6 +7,7 @@ import {
   iconParam,
   iconStem,
   matchAcrossSets,
+  previewSize,
   resolveIconParam,
   searchIndex,
   type IconSet,
@@ -40,6 +41,20 @@ const index = buildIndex(sets, {
     outline: ['heroArrowRight', 'heroMagnifyingGlass'],
     solid: ['heroArrowRightSolid'],
   },
+});
+
+describe('previewSize', () => {
+  it('leaves sets without a grid alone', () => {
+    expect(previewSize(sets[0], 20)).toBe(20);
+  });
+
+  it('snaps to a multiple of the grid, and never to zero', () => {
+    const set = { ...sets[0], grid: 16 };
+
+    expect([4, 18, 20, 22, 72].map(size => previewSize(set, size))).toEqual([
+      16, 16, 16, 16, 80,
+    ]);
+  });
 });
 
 describe('buildIndex', () => {
