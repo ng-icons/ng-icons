@@ -12,6 +12,8 @@ export interface SetMeta {
   license: string;
   /** Short caveat shown on the set's card, e.g. that the set is frozen. */
   note?: string;
+  /** Pixel grid for pixel-aligned sets; previews are sized to a multiple of it. */
+  grid?: number;
 }
 
 export const SET_META: Record<string, SetMeta> = {
@@ -80,6 +82,13 @@ export const SET_META: Record<string, SetMeta> = {
     name: 'Game Icons',
     website: 'game-icons.net',
     license: 'CC-BY-3.0',
+  },
+  '@ng-icons/gentleface': {
+    name: 'Gentleface',
+    website: 'gentleface.com',
+    license: 'MIT AND CC-BY-3.0',
+    grid: 16,
+    note: 'Drawn on a 16px grid, so use it at 16px or an exact multiple. Brand icons are trademarks of their owners, and the Android robot is CC BY 3.0.',
   },
   '@ng-icons/heroicons': {
     name: 'Heroicons',

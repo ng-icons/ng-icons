@@ -38,6 +38,9 @@ importers:
       '@fluentui/svg-icons':
         specifier: 1.1.347
         version: 1.1.347
+      '@gentleface/icons':
+        specifier: 0.8.0
+        version: 0.8.0
       '@material-icons/svg':
         specifier: 1.0.33
         version: 1.0.33
@@ -2871,6 +2874,9 @@ packages:
   '@gar/promise-retry@1.0.3':
     resolution: {integrity: sha512-GmzA9ckNokPypTg10pgpeHNQe7ph+iIKKmhKu3Ob9ANkswreCx7R3cKmY781K8QK3AqVL3xVh9A42JvIAbkkSA==}
     engines: {node: ^20.17.0 || >=22.9.0}
+
+  '@gentleface/icons@0.8.0':
+    resolution: {integrity: sha512-aDmUkjZUiwmkgCmCsV8U1nyLG1+mVSbINdhVCdCFrP6HtQzkP/PrDs98vFd6EZqB6zKkN3zpEBXnyVkR0ywCeg==}
 
   '@harperfast/extended-iterable@1.0.3':
     resolution: {integrity: sha512-sSAYhQca3rDWtQUHSAPeO7axFIUJOI6hn1gjRC5APVE1a90tuyT8f5WIgRsFhhWA7htNkju2veB9eWL6YHi/Lw==}
@@ -15975,6 +15981,8 @@ snapshots:
   '@fluentui/svg-icons@1.1.347': {}
 
   '@gar/promise-retry@1.0.3': {}
+
+  '@gentleface/icons@0.8.0': {}
 
   '@harperfast/extended-iterable@1.0.3':
     optional: true

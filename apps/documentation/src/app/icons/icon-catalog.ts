@@ -8,6 +8,7 @@ import {
   IconIndex,
   IconSet,
   SetNames,
+  SetPreviews,
   type IconRef,
 } from './icon-index';
 
@@ -29,11 +30,14 @@ export class IconCatalog {
   private readonly bodyState = signal<Record<string, Record<string, string>>>(
     {},
   );
+  private readonly previewState = signal<SetPreviews>({});
   private readonly loading = new Map<string, Promise<unknown>>();
   private readonly failedState = signal(false);
 
   /** Null until the names have loaded. */
   readonly index = this.indexState.asReadonly();
+  /** Empty until `loadPreviews` has finished. */
+  readonly previews = this.previewState.asReadonly();
   readonly ready = computed(() => this.indexState() !== null);
   /** True once the index has failed to load, so the grid can offer a retry. */
   readonly failed = this.failedState.asReadonly();
@@ -78,6 +82,21 @@ export class IconCatalog {
       console.error('Could not load the icon index', error);
       return null;
     });
+  }
+
+  /** Fetch the few icons per set that the icon sets page shows. */
+  loadPreviews(): void {
+    if (!this.isBrowser) {
+      return;
+    }
+    this.once('previews', async () => {
+      this.previewState.set(
+        await firstValueFrom(
+          this.http.get<SetPreviews>(assetUrl(`${DATA_DIR}/previews.json`)),
+        ),
+      );
+      // As with bodies, a failure leaves skeletons and the next visit retries.
+    }).catch(() => undefined);
   }
 
   /** The SVG for an icon, or undefined until its variant has loaded. */

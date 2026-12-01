@@ -1,0 +1,14 @@
+{
+  "name": "@ng-icons/gentleface",
+  "version": "36.2.0",
+  "sideEffects": false,
+  "license": "(MIT AND CC-BY-3.0)",
+  "repository": {
+    "url": "https://github.com/ng-icons/ng-icons"
+  },
+  "homepage": "https://ng-icons.github.io/ng-icons/",
+  "dependencies": {},
+  "peerDependencies": {
+    "@ng-icons/core": "^36.2.0"
+  }
+}

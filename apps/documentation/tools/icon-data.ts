@@ -1,6 +1,11 @@
 import { existsSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import type { IconSet, IconVariant } from '../src/app/icons/icon-index';
+import {
+  PREVIEW_COUNT,
+  type IconSet,
+  type IconVariant,
+  type SetPreviews,
+} from '../src/app/icons/icon-index';
 import { SET_META } from './set-meta';
 
 /** The variant id used for a package's root entry point, e.g. `@ng-icons/lucide`. */
@@ -153,11 +158,12 @@ export interface IconData {
   names: Record<string, SetNames>;
   /** `slug/variantId -> icon bodies` */
   bodies: Record<string, VariantBodies>;
+  previews: SetPreviews;
 }
 
 /** Read every discovered entry point and shape it into the files we serve. */
 export function buildIconData(sources: IconSetSource[]): IconData {
-  const data: IconData = { sets: [], names: {}, bodies: {} };
+  const data: IconData = { sets: [], names: {}, bodies: {}, previews: {} };
 
   for (const source of sources) {
     const meta = SET_META[source.pkg];
@@ -191,10 +197,19 @@ export function buildIconData(sources: IconSetSource[]): IconData {
       website: meta?.website,
       license: meta?.license ?? 'See project',
       note: meta?.note,
+      grid: meta?.grid,
       count: variants.reduce((total, variant) => total + variant.count, 0),
       variants,
     });
     data.names[source.slug] = names;
+    data.previews[source.slug] = variants
+      .flatMap(variant =>
+        Object.values(data.bodies[`${source.slug}/${variant.id}`]).slice(
+          0,
+          PREVIEW_COUNT,
+        ),
+      )
+      .slice(0, PREVIEW_COUNT);
   }
 
   data.sets.sort((a, b) => b.count - a.count);
@@ -213,7 +228,8 @@ function titleCase(slug: string): string {
  *
  * The entry points are the bulk of it, but not all: the display names, websites
  * and licences come from `set-meta.ts`, and which entry points exist at all comes
- * from `tsconfig.base.json`. Keyed on the entry points alone, editing a set's
+ * from `tsconfig.base.json`. How many icons are previewed comes from
+ * `icon-index.ts`. Keyed on the entry points alone, editing a set's
  * name left the old `sets.json` in place and the site showed stale metadata
  * until the directory was deleted by hand.
  */
@@ -231,6 +247,7 @@ export function newestSource(
 
   for (const path of [
     join(__dirname, 'set-meta.ts'),
+    join(__dirname, '../src/app/icons/icon-index.ts'),
     ...(workspaceRoot ? [join(workspaceRoot, 'tsconfig.base.json')] : []),
   ]) {
     if (existsSync(path)) {
@@ -245,6 +262,7 @@ export function newestSource(
 export function expectedFiles(sets: IconSet[]): string[] {
   return [
     'sets.json',
+    PREVIEWS_FILE,
     ...sets.flatMap(set => [
       setNamesFile(set.slug),
       ...set.variants.map(variant => variantBodiesFile(set.slug, variant.id)),
@@ -258,6 +276,7 @@ export function readVersion(workspaceRoot: string): string {
   return JSON.parse(readFileSync(pkg, 'utf8')).version;
 }
 
+export const PREVIEWS_FILE = 'previews.json';
 export const setNamesFile = (slug: string) => `${slug}.names.json`;
 export const variantBodiesFile = (slug: string, variant: string) =>
   `${slug}.${variant.replace(/\//g, '-')}.json`;

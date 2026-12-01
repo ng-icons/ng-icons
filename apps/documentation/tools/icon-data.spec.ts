@@ -174,6 +174,16 @@ describe('discoverIconSets', () => {
     expect(heroicons.count).toBe(1288);
   });
 
+  it('previews the first icons of the first variant', () => {
+    const data = buildIconData(
+      sets.filter(set => set.pkg === '@ng-icons/heroicons'),
+    );
+
+    expect(data.previews['heroicons']).toEqual(
+      Object.values(data.bodies['heroicons/micro']).slice(0, 6),
+    );
+  });
+
   it('labels a package root entry as the default variant', () => {
     const lucide = sets.find(set => set.pkg === '@ng-icons/lucide');
 

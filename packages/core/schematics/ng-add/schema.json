@@ -25,6 +25,7 @@
           "fluent-ui",
           "font-awesome",
           "game-icons",
+          "gentleface",
           "heroicons",
           "huge-icons",
           "iconoir",
@@ -117,6 +118,10 @@
           {
             "value": "game-icons",
             "label": "Game Icons"
+          },
+          {
+            "value": "gentleface",
+            "label": "Gentleface"
           },
           {
             "value": "heroicons",

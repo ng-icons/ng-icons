@@ -680,6 +680,42 @@ export const iconsets: Iconset[] = [
       fillCurrentColor: true,
     },
   },
+  {
+    glob: 'node_modules/@gentleface/icons/svg/line-round/16/*.svg',
+    filter: isNotGentlefaceDebian,
+    output: 'packages/gentleface/src/index.ts',
+    getIconName: (name: string) => `gentleface${name}`,
+  },
+  {
+    glob: 'node_modules/@gentleface/icons/svg/line-soft/16/*.svg',
+    filter: isNotGentlefaceDebian,
+    output: 'packages/gentleface/line-soft/src/index.ts',
+    getIconName: (name: string) => `gentleface${name}LineSoft`,
+  },
+  {
+    glob: 'node_modules/@gentleface/icons/svg/line-sharp/16/*.svg',
+    filter: isNotGentlefaceDebian,
+    output: 'packages/gentleface/line-sharp/src/index.ts',
+    getIconName: (name: string) => `gentleface${name}LineSharp`,
+  },
+  {
+    glob: 'node_modules/@gentleface/icons/svg/solid-round/16/*.svg',
+    filter: isNotGentlefaceDebian,
+    output: 'packages/gentleface/solid-round/src/index.ts',
+    getIconName: (name: string) => `gentleface${name}SolidRound`,
+  },
+  {
+    glob: 'node_modules/@gentleface/icons/svg/solid-soft/16/*.svg',
+    filter: isNotGentlefaceDebian,
+    output: 'packages/gentleface/solid-soft/src/index.ts',
+    getIconName: (name: string) => `gentleface${name}SolidSoft`,
+  },
+  {
+    glob: 'node_modules/@gentleface/icons/svg/solid-sharp/16/*.svg',
+    filter: isNotGentlefaceDebian,
+    output: 'packages/gentleface/solid-sharp/src/index.ts',
+    getIconName: (name: string) => `gentleface${name}SolidSharp`,
+  },
 ];
 export interface Iconset {
   glob?: string; // where the SVG files are; omit when using `icons`
@@ -714,4 +750,13 @@ export interface SvgOptions {
  */
 function getIconSaxName(name: string): string {
   return name.replace(/Cirlce/g, 'Circle');
+}
+/**
+ * Leaves out the Debian logo, which is under copyleft terms (LGPL-3.0-or-later
+ * or CC-BY-SA-3.0). The icons that stay are not all MIT: the Android logo is
+ * CC BY 3.0, so its attribution in the package's README.notice.md and LICENSE
+ * must be kept.
+ */
+function isNotGentlefaceDebian(path: string): boolean {
+  return !path.endsWith('/brand-debian.svg');
 }

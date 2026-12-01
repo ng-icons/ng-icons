@@ -198,7 +198,23 @@
       ],
       "@ng-icons/reicon": ["./packages/reicon/src/index.ts"],
       "@ng-icons/reicon/fill": ["./packages/reicon/fill/src/index.ts"],
-      "@ng-icons/reicon/duotone": ["./packages/reicon/duotone/src/index.ts"]
+      "@ng-icons/reicon/duotone": ["./packages/reicon/duotone/src/index.ts"],
+      "@ng-icons/gentleface": ["./packages/gentleface/src/index.ts"],
+      "@ng-icons/gentleface/line-soft": [
+        "./packages/gentleface/line-soft/src/index.ts"
+      ],
+      "@ng-icons/gentleface/line-sharp": [
+        "./packages/gentleface/line-sharp/src/index.ts"
+      ],
+      "@ng-icons/gentleface/solid-round": [
+        "./packages/gentleface/solid-round/src/index.ts"
+      ],
+      "@ng-icons/gentleface/solid-soft": [
+        "./packages/gentleface/solid-soft/src/index.ts"
+      ],
+      "@ng-icons/gentleface/solid-sharp": [
+        "./packages/gentleface/solid-sharp/src/index.ts"
+      ]
     }
   },
   "exclude": ["node_modules", "tmp"]

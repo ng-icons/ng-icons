@@ -2,17 +2,14 @@ import {
   ChangeDetectionStrategy,
   Component,
   computed,
-  effect,
   inject,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { IconCatalog } from '../icons/icon-catalog';
-import { iconAt } from '../icons/icon-index';
+import { PREVIEW_COUNT, previewSize } from '../icons/icon-index';
 import { SvgIcon } from '../icons/svg-icon';
 import { Seo } from '../shared/seo';
 import { ICON_STATS } from '../shared/stats';
-
-const PREVIEW_COUNT = 6;
 
 @Component({
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -49,8 +46,8 @@ const PREVIEW_COUNT = 6;
             </div>
 
             <div class="text-sub mt-4.5 flex flex-wrap gap-2.5">
-              @for (icon of card.preview; track icon.name) {
-                <app-svg-icon [svg]="catalog.body(icon)" [size]="20" />
+              @for (svg of card.preview; track $index) {
+                <app-svg-icon [svg]="svg" [size]="card.size" />
               }
             </div>
 
@@ -88,24 +85,16 @@ export default class IconsetsPage {
     if (!index) {
       return [];
     }
-    const firstPosition = new Map<number, number>();
-    for (let position = 0; position < index.setOf.length; position++) {
-      const set = index.setOf[position];
-      if (!firstPosition.has(set)) {
-        firstPosition.set(set, position);
-      }
-    }
+    const previews = this.catalog.previews();
 
-    return index.sets.map((set, setIndex) => {
-      const start = firstPosition.get(setIndex) ?? 0;
-      const shown = Math.min(PREVIEW_COUNT, set.count);
-      return {
-        set,
-        preview: Array.from({ length: shown }, (_, i) =>
-          iconAt(index, start + i),
-        ),
-      };
-    });
+    return index.sets.map(set => ({
+      set,
+      size: previewSize(set, 20),
+      // Undefined bodies render as skeletons until the previews have loaded.
+      preview:
+        previews[set.slug] ??
+        Array.from<undefined>({ length: Math.min(PREVIEW_COUNT, set.count) }),
+    }));
   });
 
   constructor() {
@@ -116,8 +105,6 @@ export default class IconsetsPage {
     });
 
     void this.catalog.load();
-    effect(() =>
-      this.catalog.loadBodies(this.cards().flatMap(card => card.preview)),
-    );
+    this.catalog.loadPreviews();
   }
 }
