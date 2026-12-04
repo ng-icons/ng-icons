@@ -2,7 +2,7 @@
 title: Tailwind CSS
 section: Usage
 order: 7
-lead: Tailwind's utilities work on an ng-icon, colour, size and display alike, but only once ng-icons' cascade layer is declared in the right place.
+lead: Tailwind's utilities work on an ng-icon, colour, size and display alike. With Tailwind 4 they need ng-icons' cascade layer declared in the right place first.
 ---
 
 ```html
@@ -33,7 +33,7 @@ Inheriting the text colour also means an icon looks right inside a button or a h
 }
 ```
 
-The layer exists so that your own styles win. Any declaration outside a layer beats one inside it, however specific each is, so a plain `color`, `display` or `width` in a global stylesheet overrides the component without `!important`. `ng-icon-stack` and `ng-glyph` put their host styles in the same layer. Each sizes itself from a custom property, though, so size those through their `size` input or the property (`[--ng-icon__size:2rem]`, `[--ng-glyph__size:2rem]`) rather than a sizing utility: on a stack a utility resizes the stack but not the icons in it.
+The layer exists so that your own styles win. Any declaration outside a layer beats one inside it, however specific each is, so a plain `color`, `display` or `width` in a global stylesheet overrides the component without `!important`. `ng-icon-stack` and `ng-glyph` put their host styles in the same layer. Their `size` inputs set the size custom property inline, which outranks any class without `!important`, so size them through those inputs rather than a utility: on a stack a utility resizes the stack but not the icons in it, and on a glyph it resizes the box but not the glyph.
 
 Tailwind 4 puts its utilities in real cascade layers, which changes the picture. A layer's precedence comes from **where it is first declared**, not from where its rules are written, and Angular injects component styles after your stylesheet has loaded. If `ng-icon` is first declared by the component, it lands above Tailwind's `utilities` layer and wins every `text-*`, `size-*` or `hidden` class. Icons then silently fall back to inheriting their parent's colour and keep their default size and display.
 
