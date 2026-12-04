@@ -89,6 +89,7 @@ describe('host styles', () => {
       render(
         wrap(`
           ng-icon, ng-glyph, ng-icon-stack { display: block; width: 10px; overflow: visible; }
+          ng-icon-stack { position: absolute; }
           ng-icon-stack > ng-icon { position: static; }
         `),
       ),
@@ -105,6 +106,10 @@ describe('host styles', () => {
       },
     );
 
+    it('overrides the stack host position', () => {
+      expect(styleOf('ng-icon-stack').position).toBe('absolute');
+    });
+
     it('keeps the stacked icons absolutely positioned', () => {
       expect(styleOf('ng-icon-stack > ng-icon').position).toBe('absolute');
     });
@@ -116,9 +121,12 @@ describe('host styles', () => {
     const host = nativeElement.querySelector('p > ng-icon')!;
     const svg = host.querySelector('svg')!;
 
+    const hostBox = host.getBoundingClientRect();
+    const svgBox = svg.getBoundingClientRect();
+
     expect(getComputedStyle(host).verticalAlign).toBe('middle');
-    expect(svg.getBoundingClientRect().top).toBeCloseTo(
-      host.getBoundingClientRect().top,
-    );
+    expect(svgBox.top).toBeCloseTo(hostBox.top);
+    expect(svgBox.width).toBeCloseTo(hostBox.width);
+    expect(svgBox.height).toBeCloseTo(hostBox.height);
   });
 });
