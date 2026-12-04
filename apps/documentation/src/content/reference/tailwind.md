@@ -2,7 +2,7 @@
 title: Tailwind CSS
 section: Usage
 order: 7
-lead: Tailwind's text colour utilities work on an ng-icon, but only once ng-icons' cascade layer is declared in the right place. Sizing utilities never apply, and there is a reason for that too.
+lead: Tailwind's utilities work on an ng-icon, colour, size and display alike, but only once ng-icons' cascade layer is declared in the right place.
 ---
 
 ```html
@@ -22,14 +22,20 @@ Inheriting the text colour also means an icon looks right inside a button or a h
 ```css
 @layer ng-icon {
   :host {
+    display: inline-block;
+    width: var(--ng-icon__size, 1em);
+    height: var(--ng-icon__size, 1em);
+    line-height: initial;
+    vertical-align: initial;
+    overflow: hidden;
     color: var(--ng-icon__color, currentColor);
   }
 }
 ```
 
-The layer exists so that your own styles win. Any declaration outside a layer beats one inside it, however specific each is, so a plain `color` in a global stylesheet overrides the component without `!important`.
+The layer exists so that your own styles win. Any declaration outside a layer beats one inside it, however specific each is, so a plain `color`, `display` or `width` in a global stylesheet overrides the component without `!important`. `ng-icon-stack` and `ng-glyph` put their host styles in the same layer. Each sizes itself from a custom property, though, so size those through their `size` input or the property (`[--ng-icon__size:2rem]`, `[--ng-glyph__size:2rem]`) rather than a sizing utility: on a stack a utility resizes the stack but not the icons in it.
 
-Tailwind 4 puts its utilities in real cascade layers, which changes the picture. A layer's precedence comes from **where it is first declared**, not from where its rules are written, and Angular injects component styles after your stylesheet has loaded. If `ng-icon` is first declared by the component, it lands above Tailwind's `utilities` layer and wins every `text-*` class. Icons then silently fall back to inheriting their parent's colour.
+Tailwind 4 puts its utilities in real cascade layers, which changes the picture. A layer's precedence comes from **where it is first declared**, not from where its rules are written, and Angular injects component styles after your stylesheet has loaded. If `ng-icon` is first declared by the component, it lands above Tailwind's `utilities` layer and wins every `text-*`, `size-*` or `hidden` class. Icons then silently fall back to inheriting their parent's colour and keep their default size and display.
 
 Naming the layer before importing Tailwind fixes it, because that is where its position is decided:
 
@@ -59,18 +65,11 @@ The exception is if you have wrapped Tailwind in explicit layers yourself, which
 }
 ```
 
-## Sizing needs the input, not a utility
+## Sizing with utilities or the input
 
-`size-*`, `w-*` and `h-*` have no effect on an `ng-icon`. Only the colour declaration is inside the layer; the component sets its own width and height outside one, so those declarations beat any utility class:
+With the layer declared first, `size-*`, `w-*` and `h-*` size an `ng-icon` like any other element. A utility beats the `size` input too, since the input only sets the `--ng-icon__size` custom property that the layered `width` and `height` read.
 
-```css
-:host {
-  width: var(--ng-icon__size, 1em);
-  height: var(--ng-icon__size, 1em);
-}
-```
-
-Use the `size` input, which accepts any CSS length:
+The `size` input accepts any CSS length:
 
 ```html
 <ng-icon name="heroUsers" size="2rem" />
@@ -88,8 +87,8 @@ Because the default is `1em`, `text-lg` and friends already scale an icon along 
 Stroke width is written as an inline style on the icon's SVG, so Tailwind's stroke utilities cannot override it whichever element they land on. Use the strokeWidth input or the --ng-icon__stroke-width custom property instead.
 </blockquote>
 
-## When a colour class does nothing
+## When a class does nothing
 
-Check the order of the layers rather than the class. In the browser's style inspector the `color` declaration on the host will show as winning from `@layer ng-icon`, with your `text-*` class listed below it as overridden. That means the layer was first declared by the component, so move the `@layer ng-icon;` statement above your Tailwind import.
+Check the order of the layers rather than the class. In the browser's style inspector the declaration on the host will show as winning from `@layer ng-icon`, with your class listed below it as overridden. That means the layer was first declared by the component, so move the `@layer ng-icon;` statement above your Tailwind import.
 
-It is worth pinning this down in a test if you can, because nothing fails loudly when it regresses: icons keep rendering, just in the wrong colour.
+It is worth pinning this down in a test if you can, because nothing fails loudly when it regresses: icons keep rendering, just in the wrong colour or size.

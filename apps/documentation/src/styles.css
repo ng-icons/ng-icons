@@ -1,10 +1,9 @@
 /*
- * Register ng-icons' cascade layer before Tailwind's so text-colour utilities
- * win on an <ng-icon>.
+ * Register ng-icons' cascade layer before Tailwind's so utilities win on an
+ * <ng-icon>.
  *
- * @ng-icons/core styles the component with
- * `:host { color: var(--ng-icon__color, currentColor) }` inside
- * `@layer ng-icon`, precisely so global styles can override it. But a layer's
+ * @ng-icons/core puts the component's host styles, `color` among them, inside
+ * `@layer ng-icon`, precisely so global styles can override them. But a layer's
  * precedence comes from where it is first declared, and the component's styles
  * are injected after ours, which put `ng-icon` above Tailwind's `utilities`.
  * The declaration then beat every `text-primary`/`text-sub` class and each icon

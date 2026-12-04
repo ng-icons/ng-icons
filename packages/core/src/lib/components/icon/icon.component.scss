@@ -1,22 +1,23 @@
-:host {
-  display: inline-block;
-  width: var(--ng-icon__size, 1em);
-  height: var(--ng-icon__size, 1em);
-  line-height: initial;
-  vertical-align: initial;
-  overflow: hidden;
-}
-
-:host ::ng-deep svg {
-  width: inherit;
-  height: inherit;
-  vertical-align: inherit;
-}
-
-// We have to have this in a separate layer to be able to override it
-// in global styles: https://github.com/ng-icons/ng-icons/issues/146
+// The host's defaults live in a layer so that global styles can override them
+// without !important: any declaration outside a layer beats one inside it,
+// whatever its specificity. https://github.com/ng-icons/ng-icons/issues/146
 @layer ng-icon {
   :host {
+    display: inline-block;
+    width: var(--ng-icon__size, 1em);
+    height: var(--ng-icon__size, 1em);
+    line-height: initial;
+    vertical-align: initial;
+    overflow: hidden;
     color: var(--ng-icon__color, currentColor);
   }
+}
+
+// Kept outside the layer: the svg is internal and always fills the host. As a
+// block it sits outside the host's line box, so a `vertical-align` or
+// `line-height` set on the host aligns the icon without shifting the svg.
+:host ::ng-deep svg {
+  display: block;
+  width: inherit;
+  height: inherit;
 }

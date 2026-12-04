@@ -1,7 +1,11 @@
-:host {
-  display: inline-block;
-  width: var(--ng-glyph__size);
-  height: var(--ng-glyph__size);
-  font-size: var(--ng-glyph__size);
-  overflow: hidden;
+// In the same layer as ng-icon's host styles, so global styles override them
+// without !important. See icon.component.scss.
+@layer ng-icon {
+  :host {
+    display: inline-block;
+    width: var(--ng-glyph__size);
+    height: var(--ng-glyph__size);
+    font-size: var(--ng-glyph__size);
+    overflow: hidden;
+  }
 }
