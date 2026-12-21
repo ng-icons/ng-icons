@@ -101,7 +101,6 @@
       "inputs": ["default", "^default"]
     }
   },
-  "nxCloudAccessToken": "ZTU5Nzk3NjQtZjUzMC00YzA1LWE3MGItMjRiNmFiOWFhYTllfHJlYWQ=",
   "defaultBase": "origin/main",
   "release": {
     "projectsRelationship": "fixed",
@@ -116,5 +115,6 @@
   },
   "tui": {
     "enabled": false
-  }
+  },
+  "nxCloudId": "6b2919ac522896e01043c768"
 }
