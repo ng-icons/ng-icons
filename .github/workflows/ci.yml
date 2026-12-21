@@ -55,7 +55,10 @@ jobs:
       - run: pnpm exec nx generate @ng-icons/workspace-plugin:update-readmes
       - run: git add -A && git diff --staged --exit-code
 
-      - run: pnpm exec nx-cloud record -- nx format:check
+      # Not wrapped in `nx-cloud record`: Nx Cloud refuses to record runs from
+      # forks, which failed this step on every fork PR even when formatting
+      # was clean, and stopped the lint, test and build steps below running.
+      - run: pnpm exec nx format:check
       - run: pnpm exec nx affected -t lint test build
 
       # The docs site reads all 40 icon packages off disk from the TypeScript
