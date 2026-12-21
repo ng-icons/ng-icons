@@ -55,24 +55,26 @@ describe('host styles', () => {
     globalStyles = undefined;
   });
 
-  it('applies the defaults when nothing overrides them', async () => {
-    await render();
+  describe('with no global styles', () => {
+    beforeEach(() => render());
 
-    expect(styleOf('p > ng-icon')).toMatchObject({
-      display: 'inline-block',
-      width: '16px',
-      overflow: 'hidden',
+    it.each([
+      [
+        'p > ng-icon',
+        { display: 'inline-block', width: '16px', overflow: 'hidden' },
+      ],
+      [
+        'ng-glyph',
+        { display: 'inline-block', width: '30px', overflow: 'hidden' },
+      ],
+      ['ng-icon-stack', { display: 'inline-flex', width: '24px' }],
+    ])('applies the %s host defaults', (selector, defaults) => {
+      expect(styleOf(selector)).toMatchObject(defaults);
     });
-    expect(styleOf('ng-glyph')).toMatchObject({
-      display: 'inline-block',
-      width: '30px',
-      overflow: 'hidden',
+
+    it('positions the stacked icons absolutely', () => {
+      expect(styleOf('ng-icon-stack > ng-icon').position).toBe('absolute');
     });
-    expect(styleOf('ng-icon-stack')).toMatchObject({
-      display: 'inline-flex',
-      width: '24px',
-    });
-    expect(styleOf('ng-icon-stack > ng-icon').position).toBe('absolute');
   });
 
   // Unlayered, as in a plain global stylesheet, and in a layer declared after
