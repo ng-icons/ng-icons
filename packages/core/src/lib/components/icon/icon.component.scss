@@ -1,22 +1,25 @@
-:host {
-  display: inline-block;
-  width: var(--ng-icon__size, 1em);
-  height: var(--ng-icon__size, 1em);
-  line-height: initial;
-  vertical-align: initial;
-  overflow: hidden;
-}
-
-:host ::ng-deep svg {
-  width: inherit;
-  height: inherit;
-  vertical-align: inherit;
-}
-
-// We have to have this in a separate layer to be able to override it
-// in global styles: https://github.com/ng-icons/ng-icons/issues/146
+// The host's defaults live in a layer so that global styles can override them
+// without !important: any declaration outside a layer beats one inside it,
+// whatever its specificity. https://github.com/ng-icons/ng-icons/issues/146
 @layer ng-icon {
   :host {
+    display: inline-block;
+    width: var(--ng-icon__size, 1em);
+    height: var(--ng-icon__size, 1em);
+    line-height: initial;
+    vertical-align: initial;
+    overflow: hidden;
     color: var(--ng-icon__color, currentColor);
   }
+}
+
+// Kept outside the layer: the svg is internal and always fills the host.
+// Aligned to the top of the host's line box, it stays put when the host's
+// `vertical-align` or `line-height` is overridden. It stays inline, over
+// Tailwind's preflight, so a host made `display: inline` keeps its line.
+:host ::ng-deep svg {
+  display: inline;
+  width: inherit;
+  height: inherit;
+  vertical-align: top;
 }

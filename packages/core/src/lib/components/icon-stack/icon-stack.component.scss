@@ -1,12 +1,18 @@
-:host {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-  width: var(--ng-icon__size);
-  height: var(--ng-icon__size);
+// In the same layer as ng-icon's host styles, so global styles override them
+// without !important. See icon.component.scss.
+@layer ng-icon {
+  :host {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: var(--ng-icon__size);
+    height: var(--ng-icon__size);
+  }
 }
 
+// Kept outside the layer: this is what stacks the icons, not a default to
+// override.
 :host ::ng-deep ng-icon {
   position: absolute;
 }
