@@ -1,10 +1,11 @@
 // In the same layer as ng-icon's host styles, so global styles override them
-// without !important. See icon.component.scss.
+// without !important. See icon.component.scss. The box is 1em, so it follows
+// the font size the `size` input binds inline.
 @layer ng-icon {
   :host {
     display: inline-block;
-    width: var(--ng-glyph__size);
-    height: var(--ng-glyph__size);
+    width: 1em;
+    height: 1em;
     overflow: hidden;
   }
 }
