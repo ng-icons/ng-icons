@@ -152,7 +152,7 @@ The following packages are available:
 | `@ng-icons/keyline-icons`        | MIT                                   |
 | `@ng-icons/reicon`               | MIT                                   |
 | `@ng-icons/gentleface`           | MIT (Android brand icon: CC BY 3.0)   |
-| `@ng-icons/neural-icons`         | MIT (historical ISC notices retained) |
+| `@ng-icons/neural-icons`         | MIT (Phosphor MIT + Lucide ISC)       |
 
 ## Usage
 

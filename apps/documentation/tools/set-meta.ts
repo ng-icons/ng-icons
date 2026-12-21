@@ -165,7 +165,7 @@ export const SET_META: Record<string, SetMeta> = {
     name: 'Neural Icons',
     website: 'icons.neuralui.org',
     license: 'MIT',
-    note: 'Outline and filled pairs from the reviewed Neural Icons 1.5.0 catalog; historical ISC notices are preserved.',
+    note: 'Outline and filled pairs from the reviewed Neural Icons 1.5.0 catalog. The package LICENSE also carries the Phosphor Icons (MIT) and Lucide (ISC) notices.',
   },
   '@ng-icons/octicons': {
     name: 'Octicons',
