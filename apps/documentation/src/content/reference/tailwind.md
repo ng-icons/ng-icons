@@ -33,7 +33,7 @@ Inheriting the text colour also means an icon looks right inside a button or a h
 }
 ```
 
-The layer exists so that your own styles win. Any declaration outside a layer beats one inside it, however specific each is, so a plain `color`, `display` or `width` in a global stylesheet overrides the component without `!important`. `ng-icon-stack` and `ng-glyph` put their host styles in the same layer. Their `size` inputs set the size custom property inline, which outranks any class without `!important`, so size them through those inputs rather than a utility: on a stack a utility resizes the stack but not the icons in it, and on a glyph it resizes the box but not the glyph.
+The layer exists so that your own styles win. Any declaration outside a layer beats one inside it, however specific each is, so a plain `color`, `display` or `width` in a global stylesheet overrides the component without `!important`. `ng-icon-stack` and `ng-glyph` put their host styles in the same layer. Size them through their `size` inputs rather than a utility: a utility overrides the host box, but the icons in a stack and the glyph's font take their size from the input, so they do not follow it.
 
 Tailwind 4 puts its utilities in real cascade layers, which changes the picture. A layer's precedence comes from **where it is first declared**, not from where its rules are written, and Angular injects component styles after your stylesheet has loaded. If `ng-icon` is first declared by the component, it lands above Tailwind's `utilities` layer and wins every `text-*`, `size-*` or `hidden` class. Icons then silently fall back to inheriting their parent's colour and keep their default size and display.
 
