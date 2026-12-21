@@ -161,6 +161,12 @@ export const SET_META: Record<string, SetMeta> = {
     website: 'mynaui.com',
     license: 'MIT',
   },
+  '@ng-icons/neural-icons': {
+    name: 'Neural Icons',
+    website: 'icons.neuralui.org',
+    license: 'MIT',
+    note: 'Outline and filled pairs from the reviewed Neural Icons 1.5.0 catalog.',
+  },
   '@ng-icons/octicons': {
     name: 'Octicons',
     website: 'github.com/primer/octicons',
