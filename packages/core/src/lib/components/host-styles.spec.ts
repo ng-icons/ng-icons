@@ -137,4 +137,16 @@ describe('host styles', () => {
     expect(svgBox.width).toBeCloseTo(hostBox.width);
     expect(svgBox.height).toBeCloseTo(hostBox.height);
   });
+
+  // Tailwind's preflight makes every svg a block, in its `base` layer.
+  it('keeps an inline host in its line of text', async () => {
+    await render(`
+      @layer base { svg { display: block; } }
+      .aligned { display: inline; }
+    `);
+
+    const paragraph = nativeElement.querySelector('p')!;
+
+    expect(paragraph.getBoundingClientRect().height).toBe(24);
+  });
 });

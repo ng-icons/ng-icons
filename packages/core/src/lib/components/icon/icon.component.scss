@@ -13,11 +13,13 @@
   }
 }
 
-// Kept outside the layer: the svg is internal and always fills the host. As a
-// block it sits outside the host's line box, so a `vertical-align` or
-// `line-height` set on the host aligns the icon without shifting the svg.
+// Kept outside the layer: the svg is internal and always fills the host.
+// Aligned to the top of the host's line box, it stays put when the host's
+// `vertical-align` or `line-height` is overridden. It stays inline, over
+// Tailwind's preflight, so a host made `display: inline` keeps its line.
 :host ::ng-deep svg {
-  display: block;
+  display: inline;
   width: inherit;
   height: inherit;
+  vertical-align: top;
 }
