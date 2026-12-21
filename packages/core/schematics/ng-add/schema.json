@@ -41,6 +41,7 @@
           "material-symbols",
           "mono-icons",
           "mynaui",
+          "neural-icons",
           "octicons",
           "openng-icons",
           "phosphor-icons",
@@ -182,6 +183,10 @@
           {
             "value": "mynaui",
             "label": "MynaUI"
+          },
+          {
+            "value": "neural-icons",
+            "label": "Neural Icons"
           },
           {
             "value": "octicons",

@@ -2,6 +2,7 @@
 import { names } from '@nx/devkit';
 import { dirname } from 'path';
 import type { CustomPlugin } from 'svgo';
+import { isNeuralFill, isNeuralOutline } from './neural-icons';
 import { reiconDuotoneIcons, reiconIcons } from './reicon';
 export const iconsets: Iconset[] = [
   {
@@ -715,6 +716,24 @@ export const iconsets: Iconset[] = [
     filter: isNotGentlefaceDebian,
     output: 'packages/gentleface/solid-sharp/src/index.ts',
     getIconName: (name: string) => `gentleface${name}SolidSharp`,
+  },
+  {
+    glob: '*.svg',
+    gitRepo: 'https://github.com/PedroMorenoTrujillo/neural-icons.git',
+    gitRef: 'de6bfc5892917157005e4fce3f3c166903f55f6c',
+    gitPath: 'packages/core/svg',
+    filter: isNeuralOutline,
+    output: 'packages/neural-icons/src/index.ts',
+    getIconName: (name: string) => `neural${name}`,
+  },
+  {
+    glob: '*-filled.svg',
+    gitRepo: 'https://github.com/PedroMorenoTrujillo/neural-icons.git',
+    gitRef: 'de6bfc5892917157005e4fce3f3c166903f55f6c',
+    gitPath: 'packages/core/svg',
+    filter: isNeuralFill,
+    output: 'packages/neural-icons/fill/src/index.ts',
+    getIconName: (name: string) => `neural${name.replace(/Filled$/, '')}Fill`,
   },
 ];
 export interface Iconset {

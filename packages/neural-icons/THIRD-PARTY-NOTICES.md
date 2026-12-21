@@ -1,0 +1,2030 @@
+# Third-party artwork
+
+The lists below retain the credits of the 1.4.0 catalog. For replacement drawings, entries below document the earlier artwork. See docs/qa/catalog-artwork.csv in the source repository for the per-family history.
+
+The following families use Phosphor Icons Regular and Fill artwork, version 2.1.1, scaled and centered in a 24-unit viewport. The upstream family name appears in parentheses. Both variants retain the upstream copyright and MIT license reproduced in LICENSE.
+
+https://github.com/phosphor-icons/core
+
+- accessibility (person-arms-spread)
+- address-book (address-book)
+- airplane-landing (airplane-landing)
+- airplane-takeoff (airplane-takeoff)
+- alarm (alarm)
+- align-justify (text-align-justify)
+- ambulance (ambulance)
+- anchor (anchor)
+- armchair (armchair)
+- atom (atom)
+- baby (baby)
+- baby-carriage (baby-carriage)
+- backpack (backpack)
+- bank (bank)
+- barbell (barbell)
+- barcode (barcode)
+- barricade (barricade)
+- baseball (baseball)
+- basket (basket)
+- basketball (basketball)
+- bathtub (bathtub)
+- bed (bed)
+- bell-ringing (bell-ringing)
+- bezier-curve (bezier-curve)
+- bicycle (bicycle)
+- binary (binary)
+- binoculars (binoculars)
+- bird (bird)
+- bitcoin (currency-btc)
+- bluetooth (bluetooth)
+- boat (boat)
+- bone (bone)
+- books (books)
+- boot (boot)
+- bounding-box (bounding-box)
+- bowl-food (bowl-food)
+- brain (brain)
+- bread (bread)
+- bridge (bridge)
+- broadcast (broadcast)
+- broom (broom)
+- browser-window (browser)
+- building (building)
+- building-apartment (building-apartment)
+- bus (bus)
+- butterfly (butterfly)
+- cactus (cactus)
+- cake (cake)
+- calculator (calculator)
+- campfire (campfire)
+- carrot (carrot)
+- cat (cat)
+- certificate (certificate)
+- chalkboard (chalkboard)
+- charging-station (charging-station)
+- chat-off (chat-slash)
+- church (church)
+- cloud-fog (cloud-fog)
+- cloud-moon (cloud-moon)
+- cloud-rain (cloud-rain)
+- cloud-snow (cloud-snow)
+- cloud-sun (cloud-sun)
+- coat-hanger (coat-hanger)
+- coffee (coffee)
+- coffee-bean (coffee-bean)
+- coins (coins)
+- confetti (confetti)
+- contactless-payment (contactless-payment)
+- cookie (cookie)
+- cooking-pot (cooking-pot)
+- cube (cube)
+- cutlery (fork-knife)
+- desk (desk)
+- dna (dna)
+- dog (dog)
+- door (door)
+- drop (drop)
+- egg (egg)
+- elevator (elevator)
+- exam (exam)
+- eyedropper (eyedropper)
+- face-mask (face-mask)
+- factory (factory)
+- fan (fan)
+- fire (fire)
+- fire-extinguisher (fire-extinguisher)
+- first-aid-kit (first-aid-kit)
+- fish (fish)
+- flask (flask)
+- flower (flower)
+- footprints (footprints)
+- function (function)
+- gallery (images)
+- game-controller (game-controller)
+- gas-pump (gas-pump)
+- gavel (gavel)
+- gift (gift)
+- git-diff (git-diff)
+- git-fork (git-fork)
+- gradient (gradient)
+- graduation-cap (graduation-cap)
+- guitar (guitar)
+- hamburger (hamburger)
+- hammer (hammer)
+- hand-grabbing (hand-grabbing)
+- hand-tap (hand-tap)
+- handbag (handbag)
+- handshake (handshake)
+- heading (text-h)
+- hearing (ear)
+- hearing-off (ear-slash)
+- hierarchy (tree-structure)
+- highlighter (highlighter)
+- history (clock-counter-clockwise)
+- horse (horse)
+- hospital (hospital)
+- hourglass (hourglass)
+- ice-cream (ice-cream)
+- identification-card (identification-card)
+- indent (text-indent)
+- infinity (infinity)
+- island (island)
+- joystick (joystick)
+- keyhole (keyhole)
+- lamp (lamp)
+- laptop (laptop)
+- leaf (leaf)
+- lifebuoy (lifebuoy)
+- lightbulb (lightbulb)
+- lighthouse (lighthouse)
+- mailbox (mailbox)
+- math-operations (math-operations)
+- medal (medal)
+- memory-module (memory)
+- microphone-stage (microphone-stage)
+- microscope (microscope)
+- money (money)
+- motorcycle (motorcycle)
+- mountains (mountains)
+- mouse (mouse)
+- mouse-left-click (mouse-left-click)
+- mouse-right-click (mouse-right-click)
+- mouse-scroll (mouse-scroll)
+- needle (needle)
+- newspaper (newspaper)
+- notebook (notebook)
+- office-chair (office-chair)
+- orange (orange)
+- outdent (text-outdent)
+- oven (oven)
+- package (package)
+- paint-brush (paint-brush)
+- paint-bucket (paint-bucket)
+- palette (palette)
+- pants (pants)
+- paragraph (paragraph)
+- park (park)
+- paw-print (paw-print)
+- pen-nib (pen-nib)
+- percent (percent)
+- piano-keys (piano-keys)
+- piggy-bank (piggy-bank)
+- pill (pill)
+- pin-plus (map-pin-plus)
+- pizza (pizza)
+- planet (planet)
+- plug (plug)
+- power-outage (lightning-slash)
+- push-pin (push-pin)
+- puzzle-piece (puzzle-piece)
+- rabbit (rabbit)
+- radio (radio)
+- rainbow (rainbow)
+- recycle (recycle)
+- road-horizon (road-horizon)
+- robot (robot)
+- rocket (rocket)
+- ruler (ruler)
+- running (person-simple-run)
+- sailboat (sailboat)
+- scales (scales)
+- scooter (scooter)
+- screen-rotation (device-rotate)
+- screwdriver (screwdriver)
+- shape-intersect (intersect)
+- shape-subtract (subtract)
+- shape-union (unite)
+- shapes (shapes)
+- shooting-star (shooting-star)
+- shower (shower)
+- sigma (sigma)
+- signature (signature)
+- signpost (signpost)
+- sim-card (sim-card)
+- siren (siren)
+- snowflake (snowflake)
+- soccer-ball (soccer-ball)
+- solar-panel (solar-panel)
+- steering-wheel (steering-wheel)
+- stethoscope (stethoscope)
+- storefront (storefront)
+- student (student)
+- subscript (text-subscript)
+- sun-horizon (sun-horizon)
+- sunglasses (sunglasses)
+- superscript (text-superscript)
+- swatches (swatches)
+- swimming (person-simple-swim)
+- syringe (syringe)
+- t-shirt (t-shirt)
+- taxi (taxi)
+- television (television)
+- tennis-ball (tennis-ball)
+- tent (tent)
+- test-tube (test-tube)
+- text-input (textbox)
+- thermometer (thermometer)
+- thunderstorm (cloud-lightning)
+- timer (timer)
+- toggle-switch (toggle-right)
+- toolbox (toolbox)
+- tooth (tooth)
+- tornado (tornado)
+- tractor (tractor)
+- traffic-cone (traffic-cone)
+- traffic-signal (traffic-signal)
+- train (train)
+- tram (tram)
+- translate (translate)
+- tree (tree)
+- trophy (trophy)
+- truck-trailer (truck-trailer)
+- umbrella (umbrella)
+- usb (usb)
+- user-switch (user-switch)
+- van (van)
+- vault (vault)
+- vibration (vibrate)
+- vinyl-record (vinyl-record)
+- virus (virus)
+- volleyball (volleyball)
+- warehouse (warehouse)
+- watch (watch)
+- waves (waves)
+- wheelchair (wheelchair)
+- wind (wind)
+- wine (wine)
+- wrench (wrench)
+
+## Lucide
+
+Outline geometry adapted from [Lucide](https://github.com/lucide-icons/lucide) (lucide-static 1.91.0). Legacy art comes from @ng-icons/lucide 33.2.1. Filled variants are Neural adaptations. The Lucide ISC and Feather MIT notices are reproduced in LICENSE. The upstream name is shown in parentheses when it differs.
+
+- a-arrow-down
+- a-arrow-up
+- a-large-small
+- ad
+- air-vent
+- airplay
+- alarm-clock-check
+- alarm-clock-minus
+- alarm-clock-off
+- alarm-clock-plus
+- alarm-smoke
+- align-center-horizontal
+- align-center-vertical
+- align-end-horizontal
+- align-end-vertical
+- align-horizontal-distribute-center
+- align-horizontal-distribute-end
+- align-horizontal-distribute-start
+- align-horizontal-justify-center
+- align-horizontal-justify-end
+- align-horizontal-justify-start
+- align-horizontal-space-around
+- align-horizontal-space-between
+- align-start-horizontal
+- align-start-vertical
+- align-vertical-distribute-center
+- align-vertical-distribute-end
+- align-vertical-distribute-start
+- align-vertical-justify-center
+- align-vertical-justify-end
+- align-vertical-justify-start
+- align-vertical-space-around
+- align-vertical-space-between
+- ampersand
+- ampersands
+- amphora
+- angle
+- antenna
+- anvil
+- aperture
+- app-window-mac
+- app-window-mac-minus
+- app-window-mac-plus
+- app-window-mac-x
+- app-window-minus
+- app-window-plus
+- app-window-x
+- apple
+- archive-arrow-down
+- archive-arrow-up
+- archive-x
+- armenian-dram
+- arrow-big-down
+- arrow-big-down-dash
+- arrow-big-left
+- arrow-big-left-dash
+- arrow-big-right
+- arrow-big-right-dash
+- arrow-big-up
+- arrow-big-up-dash
+- arrow-down-0-1
+- arrow-down-1-0
+- arrow-down-a-z
+- arrow-down-from-line
+- arrow-down-narrow-wide
+- arrow-down-to-dot
+- arrow-down-to-line
+- arrow-down-up
+- arrow-down-z-a
+- arrow-left-from-line
+- arrow-left-right
+- arrow-left-to-line
+- arrow-right-from-line
+- arrow-right-to-line
+- arrow-up-0-1
+- arrow-up-1-0
+- arrow-up-a-z
+- arrow-up-down
+- arrow-up-from-dot
+- arrow-up-from-line
+- arrow-up-narrow-wide
+- arrow-up-to-line
+- arrow-up-z-a
+- arrows-from-axis-dashed-horizontal
+- arrows-from-axis-dashed-vertical
+- arrows-from-axis-horizontal
+- arrows-from-axis-vertical
+- arrows-to-axis-dashed-horizontal
+- arrows-to-axis-dashed-vertical
+- arrows-to-axis-horizontal
+- arrows-to-axis-vertical
+- arrows-up-from-line
+- asterisk
+- asterism
+- astroid
+- audio-lines
+- audio-lines-off
+- audio-lines-x
+- audio-waveform
+- avocado
+- award
+- axe
+- axis-3d
+- azerbaijani-manat
+- bacon
+- badge
+- badge-cent
+- badge-dollar-sign
+- badge-euro
+- badge-exclamation-point
+- badge-indian-rupee
+- badge-info
+- badge-japanese-yen
+- badge-minus
+- badge-percent
+- badge-plus
+- badge-pound-sterling
+- badge-question-mark
+- badge-russian-ruble
+- badge-swiss-franc
+- badge-turkish-lira
+- badge-x
+- baggage-claim
+- balcony
+- ball-wave
+- balloon
+- banana
+- bandage
+- bangladeshi-taka
+- banknote
+- banknote-arrow-down
+- banknote-arrow-up
+- banknote-check
+- banknote-x
+- barrel
+- baseline
+- battery-exclamation-point
+- battery-full
+- battery-low
+- battery-medium
+- battery-plus
+- beach-ball
+- beaker
+- bean
+- bean-off
+- bed-double
+- bed-single
+- beef
+- beef-off
+- beer
+- beer-off
+- belarusian-ruble
+- bell-check
+- bell-dot
+- bell-electric
+- bell-minus
+- bell-plus
+- between-horizontal-end
+- between-horizontal-start
+- between-vertical-end
+- between-vertical-start
+- biceps-flexed
+- big-wave
+- biohazard
+- birdhouse
+- blend
+- blender
+- blinds
+- blocks
+- bluetooth-connected
+- bluetooth-off
+- bluetooth-searching
+- bolt
+- bomb
+- bone-fracture
+- book
+- book-a
+- book-audio
+- book-bookmark
+- book-check
+- book-copy
+- book-dashed
+- book-down
+- book-exclamation-point
+- book-headphones
+- book-heart
+- book-image
+- book-key
+- book-lock
+- book-minus
+- book-open-check
+- book-open-text
+- book-plus
+- book-search
+- book-text
+- book-type
+- book-up
+- book-up-2
+- book-user
+- book-x
+- bookmark-check
+- bookmark-minus
+- bookmark-off
+- bookmark-plus
+- bookmark-x
+- boom-box
+- bot-check
+- bot-message-square
+- bot-minus
+- bot-off
+- bot-plus
+- bot-x
+- bottle-wine
+- bow-arrow
+- bowl-chopsticks
+- bowling
+- box-dashed
+- boxes
+- boxes-linked
+- boxing-glove
+- braces-sigma
+- brackets
+- brain-circuit
+- brain-cog
+- brain-off
+- brick-wall
+- brick-wall-fire
+- brick-wall-shield
+- briefcase-business
+- briefcase-conveyor-belt
+- briefcase-medical
+- briefcase-plus
+- bring-to-front
+- broccoli
+- broom-sparkles
+- brush
+- brush-cleaning
+- bubbles
+- bug-off
+- bug-play
+- bug-stop
+- bug-x
+- building-complex
+- building-complex-plus
+- bus-front
+- cable
+- cable-car
+- cake-slice
+- calendar-1
+- calendar-arrow-down
+- calendar-arrow-left
+- calendar-arrow-right
+- calendar-arrow-up
+- calendar-check-2
+- calendar-chevrons-left
+- calendar-chevrons-right
+- calendar-clock
+- calendar-cog
+- calendar-days
+- calendar-fold
+- calendar-heart
+- calendar-minus-2
+- calendar-off
+- calendar-plus-2
+- calendar-range
+- calendar-rss
+- calendar-search
+- calendar-sync
+- calendar-x-2
+- calendars
+- camcorder
+- camcorder-off
+- can
+- can-soda
+- candy
+- candy-cane
+- candy-off
+- cannabis
+- cannabis-off
+- cap
+- captions-off
+- car-battery
+- car-front
+- car-taxi-front
+- caravan
+- carets-from-axis-dashed-horizontal
+- carets-from-axis-dashed-vertical
+- carets-from-axis-horizontal
+- carets-from-axis-vertical
+- carets-to-axis-dashed-horizontal
+- carets-to-axis-dashed-vertical
+- carets-to-axis-horizontal
+- carets-to-axis-vertical
+- carton
+- carton-off
+- case-lower
+- case-sensitive
+- case-upper
+- cassette-tape
+- cast
+- castle
+- cctv
+- cctv-off
+- chart-bar-big
+- chart-bar-decreasing
+- chart-bar-increasing
+- chart-bar-stacked
+- chart-column-big
+- chart-column-decreasing
+- chart-column-increasing
+- chart-column-stacked
+- chart-no-axes-column
+- chart-no-axes-column-decreasing
+- chart-no-axes-column-increasing
+- chart-no-axes-combined
+- chart-no-axes-gantt
+- chart-quadrant
+- chart-spline
+- check-check
+- check-line
+- cheese
+- chef-hat
+- cherry
+- chess-bishop
+- chess-king
+- chess-knight
+- chess-pawn
+- chess-queen
+- chess-rook
+- chevron-first
+- chevron-last
+- chevrons-down
+- chevrons-down-up
+- chevrons-down-up-offset
+- chevrons-from-axis-dashed-horizontal
+- chevrons-from-axis-dashed-vertical
+- chevrons-from-axis-horizontal
+- chevrons-from-axis-vertical
+- chevrons-left-right-ellipsis
+- chevrons-right-left
+- chevrons-right-left-offset
+- chevrons-to-axis-dashed-horizontal
+- chevrons-to-axis-dashed-vertical
+- chevrons-to-axis-horizontal
+- chevrons-to-axis-vertical
+- chevrons-up
+- chevrons-up-down
+- chocolate-bar
+- chrome — legacy
+- cigarette
+- cigarette-off
+- cinema
+- circle-arrow-down
+- circle-arrow-down-left-exit
+- circle-arrow-down-right-exit
+- circle-arrow-left
+- circle-arrow-right
+- circle-arrow-up
+- circle-arrow-up-left-exit
+- circle-arrow-up-right-exit
+- circle-bounce
+- circle-check-big
+- circle-chevron-down
+- circle-chevron-left
+- circle-chevron-right
+- circle-chevron-up
+- circle-chevrons-down
+- circle-chevrons-left
+- circle-chevrons-right
+- circle-chevrons-up
+- circle-dashed
+- circle-dashed-check
+- circle-divide
+- circle-dollar-sign
+- circle-dot-dashed
+- circle-ellipsis
+- circle-equal
+- circle-euro
+- circle-fading-arrow-up
+- circle-fading-check
+- circle-fading-play
+- circle-fading-plus
+- circle-gauge
+- circle-letter-a
+- circle-letter-b
+- circle-letter-c
+- circle-letter-d
+- circle-letter-e
+- circle-letter-f
+- circle-letter-g
+- circle-letter-h
+- circle-letter-i
+- circle-letter-j
+- circle-letter-k
+- circle-letter-l
+- circle-letter-m
+- circle-letter-n
+- circle-letter-o
+- circle-letter-p
+- circle-letter-p-off
+- circle-letter-q
+- circle-letter-r
+- circle-letter-s
+- circle-letter-t
+- circle-letter-u
+- circle-letter-v
+- circle-letter-w
+- circle-letter-x
+- circle-letter-y
+- circle-letter-z
+- circle-list
+- circle-minus
+- circle-off
+- circle-pause
+- circle-percent
+- circle-person-arms-spread
+- circle-pile
+- circle-play
+- circle-plus
+- circle-pound-sterling
+- circle-power
+- circle-slash
+- circle-slash-2
+- circle-small
+- circle-speed-lines
+- circle-star
+- circle-stop
+- circle-user
+- circle-user-round
+- circuit-board
+- citrus
+- clapperboard
+- clef-alto
+- clef-bass
+- clef-treble
+- clipboard-check
+- clipboard-clock
+- clipboard-copy
+- clipboard-empty (clipboard)
+- clipboard-minus
+- clipboard-pen
+- clipboard-pen-line
+- clipboard-plus
+- clipboard-type
+- clipboard-x
+- clock-1
+- clock-10
+- clock-11
+- clock-12
+- clock-2
+- clock-3
+- clock-5
+- clock-6
+- clock-7
+- clock-8
+- clock-9
+- clock-arrow-down
+- clock-arrow-left
+- clock-arrow-right
+- clock-arrow-up
+- clock-check
+- clock-exclamation-point
+- clock-fading
+- closed-caption
+- cloud-backup
+- cloud-check
+- cloud-cog
+- cloud-drizzle
+- cloud-exclamation-point
+- cloud-hail
+- cloud-moon-rain
+- cloud-off
+- cloud-rain-wind
+- cloud-sun-rain
+- cloud-sync
+- cloudy
+- clover
+- club
+- code-xml
+- codepen — legacy
+- codesandbox — legacy
+- cog
+- columns-2
+- columns-2-plus-left
+- columns-2-plus-right
+- columns-3
+- columns-3-cog
+- columns-4
+- combine
+- component
+- computer
+- concierge-bell
+- cone
+- construction
+- contact
+- contact-round
+- container
+- contrast
+- copy-check
+- copy-minus
+- copy-plus
+- copy-slash
+- copy-x
+- copyleft
+- corner-left-down
+- corner-left-up
+- corner-right-down
+- corner-right-up
+- cpu-ai
+- creative-commons
+- credit-card-check
+- credit-card-minus
+- credit-card-plus
+- credit-card-reader
+- credit-card-x
+- croissant
+- cross
+- crosshair
+- crown
+- cuboid
+- cup-soda
+- cupcake
+- currency
+- cylinder
+- dam
+- database-arrow-down
+- database-arrow-up
+- database-backup
+- database-check
+- database-cog
+- database-minus
+- database-plus
+- database-search
+- database-x
+- database-zap
+- decimals-arrow-left
+- decimals-arrow-right
+- delete
+- dessert
+- diagram-flow-horizontal
+- diagram-flow-vertical
+- diagram-sankey
+- diameter
+- diamond
+- diamond-minus
+- diamond-percent
+- diamond-plus
+- dice-1
+- dice-2
+- dice-3
+- dice-4
+- dice-5
+- dice-6
+- dices
+- diff
+- disc
+- disc-2
+- disc-3
+- disc-album
+- display-port
+- divide
+- dna-off
+- dock
+- doghouse
+- dome
+- donut
+- door-closed
+- door-closed-cog
+- door-closed-locked
+- door-closed-package
+- door-open
+- door-stairwell
+- dot
+- drafting-compass
+- drama
+- dribbble — legacy
+- drill
+- drone
+- droplet-off
+- droplets
+- drum
+- drumstick
+- earbuds
+- earbuds-off
+- earth
+- earth-lock
+- eclipse
+- egg-fried
+- egg-off
+- eighth-note
+- eighth-notes
+- eject
+- ellipse
+- emirati-dirham
+- engine
+- equal
+- equal-approximately
+- equal-approximately-not
+- equal-not
+- ethernet-port
+- euro
+- ev-charger
+- exclamation-mark
+- eye-closed
+- eye-dashed
+- face-angry
+- face-expressionless
+- face-grinning
+- face-neutral
+- face-slightly-frowning
+- face-slightly-smiling
+- face-slightly-smiling-plus
+- facebook — legacy
+- faucet
+- feather
+- fence
+- ferris-wheel
+- figma — legacy
+- file-axis-3d
+- file-badge
+- file-box
+- file-braces
+- file-braces-corner
+- file-chart-column
+- file-chart-column-increasing
+- file-chart-line
+- file-chart-pie
+- file-check-corner
+- file-clock
+- file-code-corner
+- file-cog
+- file-database
+- file-diff
+- file-digit
+- file-down
+- file-exclamation-point
+- file-headphone
+- file-heart
+- file-input
+- file-key
+- file-minus-corner
+- file-output
+- file-pen
+- file-pen-line
+- file-play
+- file-plus-corner
+- file-question-mark
+- file-scan
+- file-search-corner
+- file-signal
+- file-sliders
+- file-stack
+- file-symlink
+- file-terminal
+- file-text-sparkles
+- file-type
+- file-type-corner
+- file-up
+- file-user
+- file-volume
+- file-x-corner
+- fish-off
+- fish-symbol
+- fishing-hook
+- fishing-rod
+- flag-off
+- flag-triangle-left
+- flag-triangle-right
+- flame-kindling
+- flashlight
+- flashlight-off
+- flask-conical-off
+- flask-round
+- flower-2
+- focus
+- folder-archive
+- folder-bookmark
+- folder-clock
+- folder-closed
+- folder-code
+- folder-cog
+- folder-dot
+- folder-down
+- folder-git
+- folder-git-2
+- folder-heart
+- folder-input
+- folder-kanban
+- folder-key
+- folder-lock
+- folder-network
+- folder-open-dot
+- folder-output
+- folder-pen
+- folder-plus-corner
+- folder-root
+- folder-search
+- folder-search-2
+- folder-symlink
+- folder-sync
+- folder-up
+- folder-user
+- folder-users
+- folders
+- football
+- football-helmet
+- forklift
+- form
+- forward
+- frame
+- framer — legacy
+- fullscreen
+- funnel-plus
+- funnel-x
+- galaxy
+- gallery-horizontal
+- gallery-horizontal-end
+- gallery-thumbnails
+- gallery-vertical
+- gallery-vertical-end
+- gamepad
+- gamepad-directional
+- gap-horizontal
+- gap-vertical
+- gem
+- georgian-lari
+- germ
+- germ-off
+- ghost
+- git-branch-minus
+- git-branch-plus
+- git-commit-vertical
+- git-compare
+- git-compare-arrows
+- git-graph
+- git-merge-conflict
+- git-pull-request-arrow
+- git-pull-request-closed
+- git-pull-request-create
+- git-pull-request-create-arrow
+- git-pull-request-draft
+- github — legacy
+- gitlab — legacy
+- glass-water
+- glasses
+- globe-ban
+- globe-check
+- globe-clock
+- globe-code
+- globe-lock
+- globe-off
+- globe-plus
+- globe-x
+- goal
+- golf-ball
+- gpu
+- grape
+- graph-hub
+- graph-path
+- graph-ring
+- graph-star
+- grid-2x2
+- grid-2x2-check
+- grid-2x2-plus
+- grid-2x2-x
+- grid-3x2
+- grid-3x3
+- grid-3x3-off
+- grid-lines
+- grid-lines-horizontal
+- grid-lines-vertical
+- grip
+- grip-horizontal
+- groceries
+- group-objects (group)
+- guitar-electric
+- half-note
+- ham
+- hand
+- hand-coins
+- hand-fist
+- hand-heart
+- hand-helping
+- hand-metal
+- hand-platter
+- hand-truck
+- handle-bottom-right
+- hands-folded
+- hard-drive-download
+- hard-drive-upload
+- hard-hat
+- hat-glasses
+- haze
+- hd
+- hdmi-port
+- heading-1
+- heading-2
+- heading-3
+- heading-4
+- heading-5
+- heading-6
+- headphone-off
+- headset
+- heart-crack
+- heart-handshake
+- heart-minus
+- heart-off
+- heart-plus
+- heart-pulse
+- heart-x
+- heater
+- helicopter
+- hexagon
+- hiking-stick
+- hockey-stick
+- hole
+- hop
+- hop-off
+- hot-air-balloon
+- hotel
+- hourglass-cog
+- house-arrow-left
+- house-arrow-right
+- house-cog
+- house-crack-ground
+- house-heart
+- house-plug
+- house-plus
+- house-plus-center
+- house-wifi
+- houses
+- ice-cream-bowl
+- ice-skate
+- id-card
+- id-card-lanyard
+- image-down
+- image-exclamation-point
+- image-minus
+- image-off
+- image-play
+- image-plus
+- image-sparkles
+- image-up
+- image-upscale
+- import
+- indian-rupee
+- inspection-panel
+- instagram — legacy
+- iteration-ccw
+- iteration-cw
+- iv-bag
+- jacket
+- japanese-yen
+- kayak
+- kazakh-tenge
+- key-round
+- key-square
+- keyboard-music
+- keyboard-off
+- lambda
+- lamp-ceiling
+- lamp-desk
+- lamp-floor
+- lamp-wall-down
+- lamp-wall-up
+- land-plot
+- landmark
+- laptop-minimal
+- laptop-minimal-check
+- laser
+- lasso
+- lasso-select
+- layer-arrow-down
+- layer-arrow-up
+- layers-2
+- layers-arrow-down
+- layers-arrow-up
+- layers-minus
+- layers-plus
+- layout-arrow-down
+- layout-arrow-right
+- layout-freeform
+- layout-grid-circles
+- layout-grid-plus
+- layout-list
+- layout-panel-left
+- layout-panel-top
+- layout-template
+- leafy-green
+- lectern
+- lens
+- lens-concave
+- lens-convex
+- letter-a
+- letter-b
+- letter-c
+- letter-d
+- letter-e
+- letter-f
+- letter-g
+- letter-h
+- letter-i
+- letter-j
+- letter-k
+- letter-l
+- letter-m
+- letter-n
+- letter-o
+- letter-p
+- letter-q
+- letter-r
+- letter-s
+- letter-spacing
+- letter-t
+- letter-u
+- letter-v
+- letter-w
+- letter-x
+- letter-y
+- letter-z
+- letters
+- library
+- library-big
+- ligature
+- lightbulb-off
+- line-dot-bottom-vertical
+- line-dot-left-horizontal
+- line-dot-right-horizontal
+- line-dot-top-vertical
+- line-height
+- line-squiggle
+- line-style
+- link-diagonal (link)
+- link-horizontal-off
+- link-interlocked
+- link-off
+- linkedin — legacy
+- list-chevrons-down-up
+- list-chevrons-up-down
+- list-clock
+- list-collapse
+- list-end
+- list-filter
+- list-filter-plus
+- list-music
+- list-restart
+- list-single-check (list-check)
+- list-sort-ascending
+- list-sort-descending
+- list-start
+- list-todo
+- list-tree
+- list-video
+- list-x
+- list-x-corner
+- loader-circle
+- loader-pinwheel
+- locate
+- locate-fixed
+- locate-off
+- lock-open-plain (lock-open)
+- lock-plain (lock)
+- logs
+- lollipop
+- magnet
+- mail-badge
+- mail-check
+- mail-clock
+- mail-dot
+- mail-exclamation-point
+- mail-minus
+- mail-pen
+- mail-plus
+- mail-question-mark
+- mail-search
+- mail-send
+- mail-x
+- mails
+- mango
+- map-minus
+- map-pin-check
+- map-pin-check-inside
+- map-pin-house
+- map-pin-minus
+- map-pin-minus-inside
+- map-pin-off
+- map-pin-pen
+- map-pin-plus
+- map-pin-plus-inside
+- map-pin-search
+- map-pin-x
+- map-pin-x-inside
+- map-pinned
+- map-plus
+- margin
+- margin-bottom
+- margin-horizontal
+- margin-left
+- margin-right
+- margin-top
+- margin-vertical
+- mars
+- mars-stroke
+- martini
+- maximize-2
+- megaphone-off
+- memory-stick
+- merge
+- message-circle-check
+- message-circle-code
+- message-circle-dashed
+- message-circle-dashed-check
+- message-circle-exclamation-point
+- message-circle-heart
+- message-circle-more
+- message-circle-plus
+- message-circle-question-mark
+- message-circle-reply
+- message-circle-text
+- message-circle-x
+- message-square-check
+- message-square-code
+- message-square-dashed
+- message-square-diff
+- message-square-dot
+- message-square-exclamation-point
+- message-square-heart
+- message-square-lock
+- message-square-more
+- message-square-off
+- message-square-plus
+- message-square-quote
+- message-square-reply
+- message-square-share
+- message-square-text
+- message-square-x
+- messages-circle
+- metronome
+- mic-audio-lines
+- mic-signal
+- microchip
+- microwave
+- midi-port
+- milestone
+- milk
+- milk-off
+- minimize-2
+- mirror-rectangular
+- mirror-round
+- monitor-activity
+- monitor-check
+- monitor-cloud
+- monitor-cog
+- monitor-dot
+- monitor-down
+- monitor-off
+- monitor-pause
+- monitor-pc
+- monitor-play
+- monitor-smartphone
+- monitor-speaker
+- monitor-stop
+- monitor-up
+- monitor-x
+- moon-star
+- mop
+- mop-sparkles
+- moped
+- mosque
+- motorbike
+- mound-shovel
+- mountain-snow
+- mouse-off
+- mouse-pointer-2
+- mouse-pointer-2-off
+- mouse-pointer-ban
+- mouse-pointer-click
+- mouth
+- mouth-off
+- move
+- move-3d
+- move-diagonal
+- move-diagonal-2
+- move-down
+- move-down-left
+- move-down-right
+- move-horizontal
+- move-left
+- move-right
+- move-up
+- move-up-left
+- move-up-right
+- move-vertical
+- navigation-off
+- navigation-vertical
+- navigation-vertical-off
+- nepali-rupee
+- network
+- nfc
+- nigerian-naira
+- non-binary
+- notebook-dot
+- notebook-pen
+- notebook-tabs
+- notebook-text
+- notepad-text
+- notepad-text-dashed
+- numbers
+- nut
+- nut-off
+- octagon
+- octagon-exclamation-point
+- octagon-minus
+- octagon-pause
+- octagon-x
+- omega
+- opacity
+- option
+- orbit
+- origami
+- package-2
+- package-arrow-bend-up-left
+- package-check
+- package-minus
+- package-open
+- package-pen
+- package-plus
+- package-question-mark
+- package-search
+- package-x
+- paint-gun
+- paint-roller
+- paintbrush-vertical
+- panda
+- panel-bottom
+- panel-bottom-close
+- panel-bottom-dashed
+- panel-bottom-open
+- panel-left-close
+- panel-left-dashed
+- panel-left-open
+- panel-left-right-dashed
+- panel-right-close
+- panel-right-dashed
+- panel-right-open
+- panel-top
+- panel-top-bottom-dashed
+- panel-top-close
+- panel-top-dashed
+- panel-top-open
+- panels-left-bottom
+- panels-right-bottom
+- panels-top-left
+- paper-bag
+- parasol
+- parentheses
+- parking-meter
+- party-popper
+- pc-case
+- pen
+- pen-line
+- pen-off
+- pencil-line
+- pencil-off
+- pencil-ruler
+- pencil-sparkles
+- pentagon
+- perfume-bottle
+- person
+- person-cycling
+- person-ellipse
+- person-height
+- person-sitting
+- person-walking
+- person-walking-cane
+- person-walking-stick
+- person-wheelchair-mobility
+- persons-holding-hands
+- phi
+- philippine-peso
+- phone-forwarded
+- phone-incoming
+- phone-log
+- phone-missed
+- phone-outgoing
+- pi
+- piano
+- pickaxe
+- picture-in-picture
+- picture-in-picture-2
+- pilcrow
+- pilcrow-left
+- pilcrow-right
+- pill-bottle
+- pin-off
+- plane-off
+- plant-pot
+- play-off
+- playing-card
+- playing-cards
+- playing-cards-fan
+- plug-2
+- plug-zap
+- pocket — legacy
+- pocket-knife
+- podium
+- pointer
+- pointer-off
+- popcorn
+- popsicle
+- pound-sterling
+- power-off
+- printer-3d
+- printer-check
+- printer-x
+- projector
+- proportions
+- pyramid
+- question-mark
+- radar
+- radiation
+- radical
+- radio-off
+- radio-receiver
+- radio-tower
+- radius
+- rail-symbol — legacy
+- rat
+- ratio
+- receipt-cent
+- receipt-euro
+- receipt-indian-rupee
+- receipt-japanese-yen
+- receipt-pound-sterling
+- receipt-russian-ruble
+- receipt-swiss-franc
+- receipt-text
+- receipt-turkish-lira
+- rectangle-circle
+- rectangle-goggles
+- rectangle-horizontal
+- rectangle-horizontal-play
+- rectangle-horizontal-plus
+- rectangle-vertical
+- rectangle-vertical-arrow-down
+- redo-2
+- redo-dot
+- refresh-ccw-dot
+- refresh-cw
+- refresh-cw-off
+- refrigerator
+- regex
+- remove-formatting
+- repeat-1
+- repeat-2
+- repeat-off
+- replace
+- replace-all
+- reply
+- reply-all
+- ribbon
+- road
+- robot-arm
+- robot-vacuum
+- rocking-chair
+- roller-coaster
+- rose
+- rotate-3d
+- rotate-ccw-key
+- rotate-ccw-square
+- rotate-cw-clock
+- rotate-cw-fading-clock
+- rotate-cw-square
+- route-arrow-right
+- route-off
+- router
+- rows-2
+- rows-2-plus-bottom
+- rows-2-plus-top
+- rows-3
+- rows-4
+- rugby-ball
+- ruler-dimension-line
+- russian-ruble
+- salad
+- sandwich
+- satellite
+- satellite-dish
+- saudi-riyal
+- save-all
+- save-check
+- save-off
+- save-pen
+- save-plus
+- scale-3d
+- scaling
+- scan-barcode
+- scan-box
+- scan-eye
+- scan-face
+- scan-heart
+- scan-line
+- scan-qr-code
+- scan-search
+- scan-square
+- scan-text
+- school
+- scissors-line-dashed
+- scratch-blocks
+- screen-share
+- screen-share-off
+- screw
+- scroll
+- scroll-text
+- search-check
+- search-code
+- search-exclamation-point
+- search-slash
+- search-sparkles
+- search-x
+- section
+- send-horizontal
+- send-to-back
+- separator-horizontal
+- separator-vertical
+- server-cog
+- server-crash
+- server-nas
+- server-off
+- server-plus
+- settings-2
+- share-up (share)
+- sheet
+- shell
+- shelving-unit
+- shield-ban
+- shield-cog
+- shield-cog-corner
+- shield-ellipsis
+- shield-half
+- shield-house
+- shield-keyhole
+- shield-lock
+- shield-minus
+- shield-plus
+- shield-question-mark
+- shield-user
+- shield-x
+- ship
+- ship-cargo
+- ship-wheel
+- shopping-cart-minus
+- shopping-cart-plus
+- shovel
+- shower-head
+- shredder
+- shrimp
+- shrimp-off
+- shrink
+- shrub
+- shuttlecock
+- signal
+- signal-high
+- signal-low
+- signal-medium
+- signal-zero (wifi-zero)
+- signal-zero
+- signpost-big
+- siren-off
+- sixteenth-notes
+- skull
+- slack — legacy
+- slash
+- slice
+- sliders-vertical
+- smartphone-charging
+- smartphone-nfc
+- smartphone-user-round
+- snail
+- soap-dispenser-droplet
+- sofa
+- soup
+- space
+- spade
+- sparkle
+- speaker
+- speech
+- spell-check
+- spell-check-2
+- spline
+- spline-pointer
+- split
+- spool
+- sport-shoe
+- spotlight
+- spray-can
+- sprout
+- square
+- square-activity
+- square-arrow-down
+- square-arrow-down-enter
+- square-arrow-down-exit
+- square-arrow-down-left
+- square-arrow-down-left-enter
+- square-arrow-down-left-exit
+- square-arrow-down-right
+- square-arrow-down-right-enter
+- square-arrow-down-right-exit
+- square-arrow-left
+- square-arrow-left-enter
+- square-arrow-left-exit
+- square-arrow-right
+- square-arrow-right-enter
+- square-arrow-right-exit
+- square-arrow-up
+- square-arrow-up-enter
+- square-arrow-up-exit
+- square-arrow-up-left
+- square-arrow-up-left-enter
+- square-arrow-up-left-exit
+- square-arrow-up-right
+- square-arrow-up-right-enter
+- square-arrow-up-right-exit
+- square-asterisk
+- square-axis-horizontal
+- square-axis-vertical
+- square-bookmark
+- square-bottom-dashed-scissors
+- square-chart-gantt
+- square-check-big
+- square-chevron-down
+- square-chevron-left
+- square-chevron-right
+- square-chevron-up
+- square-chevrons-down
+- square-chevrons-left
+- square-chevrons-right
+- square-chevrons-up
+- square-code
+- square-dashed
+- square-dashed-bottom
+- square-dashed-bottom-code
+- square-dashed-kanban
+- square-dashed-mouse-pointer
+- square-dashed-plus
+- square-dashed-search
+- square-dashed-text
+- square-dashed-top-solid
+- square-dashed-x
+- square-dashed-x-corner
+- square-dimensions
+- square-divide
+- square-dot
+- square-equal
+- square-exclamation-point
+- square-function
+- square-kanban
+- square-kanban-plus
+- square-letter-a
+- square-letter-b
+- square-letter-c
+- square-letter-d
+- square-letter-e
+- square-letter-f
+- square-letter-g
+- square-letter-h
+- square-letter-i
+- square-letter-j
+- square-letter-k
+- square-letter-l
+- square-letter-m
+- square-letter-n
+- square-letter-o
+- square-letter-p
+- square-letter-p-off
+- square-letter-q
+- square-letter-r
+- square-letter-s
+- square-letter-t
+- square-letter-u
+- square-letter-v
+- square-letter-w
+- square-letter-x
+- square-letter-y
+- square-letter-z
+- square-library
+- square-list
+- square-menu
+- square-minus
+- square-mouse-pointer
+- square-off
+- square-padding
+- square-padding-bottom
+- square-padding-horizontal
+- square-padding-left
+- square-padding-right
+- square-padding-top
+- square-padding-vertical
+- square-pause
+- square-pen
+- square-percent
+- square-pi
+- square-pilcrow
+- square-play
+- square-plus
+- square-plus-corner
+- square-power
+- square-radical
+- square-round-corner
+- square-scissors
+- square-sigma
+- square-slash
+- square-sparkles
+- square-square
+- square-stack
+- square-star
+- square-stop
+- square-terminal
+- square-text
+- square-text-align-bottom-center
+- square-text-align-bottom-left
+- square-text-align-bottom-right
+- square-text-align-middle-center
+- square-text-align-middle-left
+- square-text-align-middle-right
+- square-text-align-top-center
+- square-text-align-top-left
+- square-text-align-top-right
+- square-user
+- square-user-round
+- square-x
+- squares-exclude
+- squircle
+- squircle-dashed
+- squirrel
+- stairs-arrow-down-left
+- stairs-arrow-up-right
+- stamp
+- star-check
+- star-half
+- star-minus
+- star-off
+- star-plus
+- star-x
+- step-back
+- step-forward
+- sticker
+- sticky-note
+- sticky-note-check
+- sticky-note-minus
+- sticky-note-off
+- sticky-note-plus
+- sticky-note-x
+- sticky-notes
+- stone
+- stretch-horizontal
+- stretch-vertical
+- stroke-line-cap-butt
+- stroke-line-cap-round
+- stroke-line-cap-square
+- stroke-line-join-bevel
+- stroke-line-join-miter
+- stroke-line-join-round
+- stroke-width
+- summary
+- sun-dim
+- sun-medium
+- sun-moon
+- sun-snow
+- sunrise
+- sunset
+- swiss-franc
+- switch-camera
+- sword
+- swords
+- table-2
+- table-cells-merge
+- table-cells-split
+- table-columns-split
+- table-of-contents
+- table-properties
+- table-rows-split
+- table-tennis
+- tablet
+- tablet-smartphone
+- tablets
+- tag-plus
+- tag-x
+- tags
+- tally-1
+- tally-2
+- tally-3
+- tally-4
+- tally-5
+- tangent
+- telescope
+- tent-tree
+- test-tube-diagonal
+- test-tubes
+- text-align-justify-center
+- text-align-justify-end
+- text-align-justify-start
+- text-cursor
+- text-cursor-input
+- text-initial
+- text-pen
+- text-quote
+- text-search
+- text-wrap
+- theater
+- thermometer-snowflake
+- thermometer-sun
+- thumbs-down
+- thumbs-up
+- tic-tac-toe
+- ticket-check
+- ticket-minus
+- ticket-percent
+- ticket-plus
+- ticket-slash
+- ticket-x
+- tickets
+- tickets-plane
+- timeline
+- timer-off
+- timer-reset
+- toggle-left
+- toilet
+- tombstone
+- tool-case
+- toothbrush
+- toothbrush-sparkles
+- torus
+- touchpad
+- touchpad-off
+- towel-rack
+- tower-control
+- toy-brick
+- trailer
+- train-front-tunnel
+- train-high-speed
+- train-track
+- transgender
+- trash-leaf
+- trash-off
+- tree-palm
+- tree-pine
+- trees
+- trello — legacy
+- trending-up-down
+- triangle
+- triangle-dashed
+- triangle-right
+- truck-electric
+- tube-lotion
+- turkish-lira
+- turntable
+- turtle
+- tv-minimal
+- tv-minimal-play
+- twitch — legacy
+- twitter — legacy
+- type
+- type-outline
+- umbrella-off
+- undo-2
+- undo-dot
+- ungroup
+- university
+- unlink-diagonal (link-broken)
+- unplug
+- usb-c-port
+- user-cog
+- user-exclamation-point
+- user-key
+- user-lock
+- user-pen
+- user-round
+- user-round-arrow-left
+- user-round-check
+- user-round-clock
+- user-round-cog
+- user-round-exclamation-point
+- user-round-group
+- user-round-key
+- user-round-minus
+- user-round-pen
+- user-round-plus
+- user-round-search
+- user-round-shield
+- user-round-star
+- user-round-stethoscope
+- user-round-x
+- user-search
+- user-shield
+- user-star
+- users-collaboration
+- users-round
+- users-round-collaboration
+- utensils-crossed
+- utility-pole
+- variable
+- vector-polygon
+- vector-square
+- vegan
+- venetian-mask
+- venus
+- venus-and-mars
+- vibrate
+- vibrate-off
+- video-off
+- videotape
+- view
+- virus-off
+- voicemail
+- volcano
+- volume-1
+- volume-slash (volume-off)
+- volume-zero (volume)
+- vote
+- wallet-cards
+- wallet-minimal
+- wallpaper
+- wand-ray (wand)
+- warehouse-waves
+- washing-machine
+- waves-arrow-down
+- waves-arrow-up
+- waves-ladder
+- waves-vertical
+- waypoints
+- webcam
+- webcam-off
+- webhook
+- webhook-off
+- weight
+- weight-tilde
+- wheat
+- wheat-off
+- whistle
+- whole-word
+- wifi-cog
+- wifi-high
+- wifi-lock
+- wifi-low
+- wifi-pen
+- wifi-sync
+- wind-arrow-down
+- wind-arrow-up
+- wine-off
+- workflow
+- worm
+- wrench-off
+- x-line-top
+- youtube — legacy
+- zap-off
+- zodiac-aquarius
+- zodiac-aries
+- zodiac-cancer
+- zodiac-capricorn
+- zodiac-gemini
+- zodiac-leo
+- zodiac-libra
+- zodiac-ophiuchus
+- zodiac-pisces
+- zodiac-sagittarius
+- zodiac-scorpio
+- zodiac-taurus
+- zodiac-virgo
