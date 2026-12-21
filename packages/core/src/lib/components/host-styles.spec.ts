@@ -115,6 +115,14 @@ describe('host styles', () => {
     });
   });
 
+  // A glyphset's stylesheet sets its own font-size on the base class, outside
+  // any layer, as material-symbols does.
+  it('sizes the glyph from its size input over the base class', async () => {
+    await render(`.glyphs { font-size: 24px; }`);
+
+    expect(styleOf('ng-glyph').fontSize).toBe('30px');
+  });
+
   it('keeps the svg filling the host when the host is aligned', async () => {
     await render(`.aligned { vertical-align: middle; line-height: 24px; }`);
 

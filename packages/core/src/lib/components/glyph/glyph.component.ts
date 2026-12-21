@@ -20,6 +20,7 @@ import { coerceCssPixelValue } from '../../utils/coercion';
     '[class]': 'glyphsetClass()',
     '[textContent]': 'name()',
     '[style.--ng-glyph__size]': 'size()',
+    '[style.font-size]': 'size()',
     '[style.color]': 'color()',
     '[style.font-variation-settings]': 'fontVariationSettings()',
   },
